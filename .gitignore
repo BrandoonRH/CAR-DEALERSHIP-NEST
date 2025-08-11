@@ -1,0 +1,61 @@
+# 🧹📦 ARCHIVOS IGNORADOS POR GIT (.gitignore)
+# Este archivo indica a Git qué archivos o carpetas debe ignorar para no subirlos al repositorio.
+# Es importante para evitar subir archivos temporales, de compilación, de entorno, etc.
+
+# 🚀 Salidas de compilación (No se suben los archivos generados al compilar el proyecto)
+ /dist
+ /node_modules
+ /build
+
+# 📝 Archivos de Logs (Ejecución, errores, debug...)
+ logs
+ *.log
+ npm-debug.log*
+ pnpm-debug.log*
+ yarn-debug.log*
+ yarn-error.log*
+ lerna-debug.log*
+
+# 💻 Archivos generados por el Sistema Operativo (innecesarios en repositorios)
+ .DS_Store  # MacOS crea este archivo en cada carpeta
+
+# 🧪 Resultados de pruebas (Coverage Reports)
+ /coverage
+ /.nyc_output
+
+# 🛠️ Archivos de configuración de IDEs (Eclipse, Cloud9, Sublime, etc)
+ /.idea
+ .project
+ .classpath
+ .c9/
+ *.launch
+ .settings/
+ *.sublime-workspace
+
+# 🛠️ Archivos de configuración de Visual Studio Code
+ .vscode/*                    # Ignorar todo dentro de .vscode/
+ !.vscode/settings.json       # Pero permitir subir settings.json (configuración general del workspace)
+ !.vscode/tasks.json          # Permitir subir tasks.json (tareas automatizadas)
+ !.vscode/launch.json         # Permitir subir launch.json (configuraciones de debug)
+ !.vscode/extensions.json     # Permitir subir extensions.json (lista de extensiones recomendadas)
+
+# 🔐 Archivos de variables de entorno (Nunca se suben, contienen datos sensibles)
+ .env
+ .env.development.local
+ .env.test.local
+ .env.production.local
+ .env.local
+
+# 📂 Directorios temporales
+ .temp
+ .tmp
+
+# 🏃 Datos de ejecución (Archivos de procesos)
+ pids
+ *.pid
+ *.seed
+ *.pid.lock
+
+# 🐞 Reportes de diagnóstico de Node.js (Crash Reports)
+ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+node_modules
